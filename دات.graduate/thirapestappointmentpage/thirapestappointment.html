@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>مواعيدي - ذات للاستشارات النفسية</title>
+ <link rel="icon" type="./img/Silver.png" href="img/Silver.png">
+   
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="../total.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- الشريط الجانبي -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+       <div class="app-title">
+                <div class="title-text">
+                    <a href="../homepage/index.html">
+                        <img src="img/Frame 392 (1).png" alt="شعار ذات" class="brand-icon">
+                    </a>
+                </div>
+            </div>
+    </div>
+
+    <div class="user-card">
+      <div class="user-info">
+        <div class="user-greeting">مرحباً،</div>
+        <div class="user-name">د. سارة أحمد</div>
+        <div class="user-role">أخصائي نفسي</div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <ul>
+        <li>
+          <a href="../thirapistcontrolpage/thirapistcontrol.html" class="nav-link">
+            <i class="fa-solid fa-gauge"></i>
+            <span>لوحة التحكم</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestcasespage/thirapestcasa.html" class="nav-link">
+            <i class="fa-solid fa-users"></i>
+            <span>الحالات</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestrequestpage/thirapestrequest.html" class="nav-link">
+            <i class="fa-regular fa-bell"></i>
+            <span>طلبات المواعيد</span>
+          </a>
+        </li>
+        <li>
+          <a href="./thirapestappointment.html" class="nav-link active">
+            <i class="fa-regular fa-calendar-days"></i>
+            <span>مواعيدي</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestnotspage/thirapestnots.html" class="nav-link">
+            <i class="fa-regular fa-note-sticky"></i>
+            <span>ملاحظات الجلسات</span>
+          </a>
+        </li>
+         <li>
+          <a href="../thirapestpersonal.page/thirapestpersonal.html" class="nav-link ">
+            <i class="fa-solid fa-user"></i>
+            <span>الملف الشخصي</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+      <div class="sidebar-footer">
+            <button class="logout-btn">
+                <img src="./img/Link.png">
+            </button>
+        </div>
+  </aside>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="main">
+
+    <!-- شريط الحالة العلوي -->
+    <section class="status-bar">
+      <button class="status-pill online">
+        <span class="dot"></span>
+        <span>متصل</span>
+      </button>
+    </section>
+
+    <!-- عنوان الصفحة -->
+    <header class="page-header">
+      <h1 class="page-title">مواعيدي</h1>
+    </header>
+
+    <!-- شريط الفلترة حسب اليوم -->
+    <section class="appts-top-bar dash-card">
+      <div class="appts-top-left">
+        <div class="date-label">اليوم: الثلاثاء 27 / 02 / 2025</div>
+        <div class="date-sub">الفترة: من 20 فبراير حتى 27 فبراير 2025</div>
+      </div>
+
+      <div class="appts-top-right">
+        <div class="day-filters">
+          <button class="day-pill active" data-filter="today">اليوم</button>
+          <button class="day-pill" data-filter="tomorrow">الغد</button>
+          <button class="day-pill" data-filter="all">كل المواعيد</button>
+        </div>
+        <div class="date-input">
+          <input type="date" id="datePicker" value="2025-02-27">
+        </div>
+      </div>
+    </section>
+
+    <!-- كرت إحصائيات المواعيد -->
+    <section class="appts-summary-card dash-card">
+      <div class="summary-header">
+        <div class="summary-title">مواعيدي</div>
+        <div class="summary-range">خلال أسبوع واحد</div>
+      </div>
+      <div class="appts-stats-row">
+        <div class="appts-stat">
+          <div class="stat-label">إجمالي المواعيد</div>
+          <div class="stat-value">5</div>
+        </div>
+        <div class="appts-stat">
+          <div class="stat-label">مواعيد اليوم</div>
+          <div class="stat-value">4</div>
+        </div>
+        <div class="appts-stat">
+          <div class="stat-label">مواعيد الغد</div>
+          <div class="stat-value">1</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قائمة المواعيد -->
+    <section class="appointments-list">
+
+      <!-- أحمد محمد - اليوم -->
+      <article class="appointment-card status-confirmed" data-day="today">
+        <header class="appointment-header">
+          <div class="appt-left">
+            <span class="appt-status-chip confirmed">مؤكد</span>
+          </div>
+
+          <div class="appt-main">
+            <div class="appt-person">
+              <div class="avatar-circle">أ</div>
+              <div>
+                <div class="appt-name">أحمد محمد</div>
+                <div class="appt-age">عمر 30 سنة</div>
+              </div>
+            </div>
+
+            <div class="appt-info-top">
+              <div class="info-mini">
+                <span class="mini-label">نوع الجلسة</span>
+                <span class="mini-value">جلسة فردية</span>
+              </div>
+              <div class="info-mini">
+                <span class="mini-label">طريقة الحضور</span>
+                <span class="mini-value">أونلاين</span>
+              </div>
+              <div class="info-mini">
+                <span class="mini-label">التصنيف</span>
+                <span class="mini-value">قلق واكتئاب</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="appt-time-block">
+            <div class="time-label">الوقت</div>
+            <div class="time-value">
+              <img src="img/hour.png" alt="time" width="14" height="14">
+              10:00 صباحاً
+            </div>
+            <div class="time-duration">مدة الجلسة: 50 دقيقة</div>
+          </div>
+        </header>
+
+        <div class="appt-note-row">
+          <input type="text" placeholder="اكتب تفاصيل الجلسة أو ملاحظاتك هنا...">
+        </div>
+
+        <footer class="appt-footer">
+          <button class="btn-outline cancel-btn">إلغاء الحجز</button>
+          <button class="btn-primary start-btn">بدء الجلسة</button>
+        </footer>
+      </article>
+
+      <!-- فاطمة علي - اليوم -->
+      <article class="appointment-card status-confirmed" data-day="today">
+        <header class="appointment-header">
+          <div class="appt-left">
+            <span class="appt-status-chip confirmed">مؤكد</span>
+          </div>
+
+          <div class="appt-main">
+            <div class="appt-person">
+              <div class="avatar-circle">ف</div>
+              <div>
+                <div class="appt-name">فاطمة علي</div>
+                <div class="appt-age">عمر 34 سنة</div>
+              </div>
+            </div>
+
+            <div class="appt-info-top">
+              <div class="info-mini">
+                <span class="mini-label">نوع الجلسة</span>
+                <span class="mini-value">جلسة أولى</span>
+              </div>
+              <div class="info-mini">
+                <span class="mini-label">طريقة الحضور</span>
+                <span class="mini-value">أونلاين</span>
+              </div>
+              <div class="info-mini">
+                <span class="mini-label">التصنيف</span>
+                <span class="mini-value">اضطراب ما بعد الصدمة</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="appt-time-block">
+            <div class="time-label">الوقت</div>
+            <div class="time-value">
+              <img src="img/hour.png" alt="time" width="14" height="14">
+              12:00 مساءً
+            </div>
+            <div class="time-duration">مدة الجلسة: 50 دقيقة</div>
+          </div>
+        </header>
+
+        <div class="appt-note-row">
+          <input type="text" placeholder="اكتب تفاصيل الجلسة أو ملاحظاتك هنا...">
+        </div>
+
+        <footer class="appt-footer">
+          <button class="btn-outline cancel-btn">إلغاء الحجز</button>
+          <button class="btn-primary start-btn">بدء الجلسة</button>
+        </footer>
+      </article>
+
+      <!-- خالد يوسف - اليوم / بانتظار التأكيد -->
+      <article class="appointment-card status-pending" data-day="today">
+        <header class="appointment-header">
+          <div class="appt-left">
+            <span class="appt-status-chip pending">قيد التأكيد</span>
+          </div>
+
+          <div class="appt-main">
+            <div class="appt-person">
+              <div class="avatar-circle">خ</div>
+              <div>
+                <div class="appt-name">خالد يوسف</div>
+                <div class="appt-age">عمر 42 سنة</div>
+              </div>
+            </div>
+
+            <div class="appt-info-top">
+              <div class="info-mini">
+                <span class="mini-label">نوع الجلسة</span>
+                <span class="mini-value">جلسة متابعة</span>
+              </div>
+              <div class="info-mini">
+                <span class="mini-label">طريقة الحضور</span>
+                <span class="mini-value">حضوري</span>
+              </div>
+              <div class="info-mini">
+                <span class="mini-label">التصنيف</span>
+                <span class="mini-value">اضطرابات النوم</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="appt-time-block">
+            <div class="time-label">الوقت</div>
+            <div class="time-value">
+              <img src="img/hour.png" alt="time" width="14" height="14">
+              05:00 مساءً
+            </div>
+            <div class="time-duration">مدة الجلسة: 50 دقيقة</div>
+          </div>
+        </header>
+
+        <div class="appt-note-row">
+          <input type="text" placeholder="اكتب تفاصيل الجلسة أو ملاحظاتك هنا...">
+        </div>
+
+        <footer class="appt-footer">
+          <button class="btn-outline cancel-btn">إلغاء الحجز</button>
+          <button class="btn-primary start-btn">بدء الجلسة</button>
+        </footer>
+      </article>
+
+      <!-- نورة سعيد - اليوم -->
+      <article class="appointment-card status-confirmed" data-day="today">
+        <header class="appointment-header">
+          <div class="appt-left">
+            <span class="appt-status-chip confirmed">مؤكد</span>
+          </div>
+
+          <div class="appt-main">
+            <div class="appt-person">
+              <div class="avatar-circle">ن</div>
+              <div>
+                <div class="appt-name">نورة سعيد</div>
+                <div class="appt-age">عمر 25 سنة</div>
+              </div>
+            </div>
+
+            <div class="appt-info-top">
+              <div class="info-mini">
+                <span class="mini-label">نوع الجلسة</span>
+                <span class="mini-value">جلسة استشارية</span>
+              </div>
+              <div class="info-mini">
+                <span class="mini-label">طريقة الحضور</span>
+                <span class="mini-value">أونلاين</span>
+              </div>
+              <div class="info-mini">
+                <span class="mini-label">التصنيف</span>
+                <span class="mini-value">اضطرابات الأكل</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="appt-time-block">
+            <div class="time-label">الوقت</div>
+            <div class="time-value">
+              <img src="img/hour.png" alt="time" width="14" height="14">
+              08:00 مساءً
+            </div>
+            <div class="time-duration">مدة الجلسة: 50 دقيقة</div>
+          </div>
+        </header>
+
+        <div class="appt-note-row">
+          <input type="text" placeholder="اكتب تفاصيل الجلسة أو ملاحظاتك هنا...">
+        </div>
+
+        <footer class="appt-footer">
+          <button class="btn-outline cancel-btn">إلغاء الحجز</button>
+          <button class="btn-primary start-btn">بدء الجلسة</button>
+        </footer>
+      </article>
+
+      <!-- عمر حسن - الغد -->
+      <article class="appointment-card status-confirmed" data-day="tomorrow">
+        <header class="appointment-header">
+          <div class="appt-left">
+            <span class="appt-status-chip confirmed">مؤكد</span>
+          </div>
+
+          <div class="appt-main">
+            <div class="appt-person">
+              <div class="avatar-circle">ع</div>
+              <div>
+                <div class="appt-name">عمر حسن</div>
+                <div class="appt-age">عمر 31 سنة</div>
+              </div>
+            </div>
+
+            <div class="appt-info-top">
+              <div class="info-mini">
+                <span class="mini-label">نوع الجلسة</span>
+                <span class="mini-value">جلسة متابعة</span>
+              </div>
+              <div class="info-mini">
+                <span class="mini-label">طريقة الحضور</span>
+                <span class="mini-value">أونلاين</span>
+              </div>
+              <div class="info-mini">
+                <span class="mini-label">التصنيف</span>
+                <span class="mini-value">اضطراب الوسواس القهري</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="appt-time-block">
+            <div class="time-label">الوقت</div>
+            <div class="time-value">
+              <img src="img/hour.png" alt="time" width="14" height="14">
+              09:00 مساءً
+            </div>
+            <div class="time-duration">مدة الجلسة: 50 دقيقة</div>
+          </div>
+        </header>
+
+        <div class="appt-note-row">
+          <input type="text" placeholder="اكتب تفاصيل الجلسة أو ملاحظاتك هنا...">
+        </div>
+
+        <footer class="appt-footer">
+          <button class="btn-outline cancel-btn">إلغاء الحجز</button>
+          <button class="btn-primary start-btn">بدء الجلسة</button>
+        </footer>
+      </article>
+
+    </section>
+
+    <footer class="footer">
+      2026 © ذات للاستشارات النفسية. جميع الحقوق محفوظة.
+    </footer>
+
+  </main>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>طلبات المواعيد</title>
+ <link rel="icon" type="./img/Silver.png" href="img/Silver.png">
+    
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="../total.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- الشريط الجانبي -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <a href="../homepage/index.html">
+                        <img src="img/Frame 392 (1).png" alt="شعار ذات" class="brand-icon">
+                    </a>
+    </div>
+
+    <div class="user-card">
+      <div class="user-info">
+        <div class="user-greeting">مرحباً،</div>
+        <div class="user-name">د. سارة أحمد</div>
+        <div class="user-role">أخصائي نفسي</div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <ul>
+        <li>
+          <a href="../thirapistcontrolpage/thirapistcontrol.html" class="nav-link">
+            <i class="fa-solid fa-gauge"></i>
+            <span>لوحة التحكم</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestcasespage/thirapestcasa.html" class="nav-link">
+            <i class="fa-solid fa-users"></i>
+            <span>الحالات</span>
+          </a>
+        </li>
+        <li>
+          <a href="./thirapestrequest.html" class="nav-link active">
+            <i class="fa-regular fa-bell"></i>
+            <span>طلبات المواعيد</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestappointmentpage/thirapestappointment.html" class="nav-link">
+            <i class="fa-regular fa-calendar-days"></i>
+            <span>مواعيدي</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestnotspage/thirapestnots.html" class="nav-link">
+            <i class="fa-regular fa-note-sticky"></i>
+            <span>ملاحظات الجلسات</span>
+          </a>
+        </li>
+         <li>
+          <a href="../thirapestpersonal.page/thirapestpersonal.html" class="nav-link">
+            <i class="fa-solid fa-user"></i>
+            <span>الملف الشخصي</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+            <button class="logout-btn">
+                <img src="./img/Link.png">
+            </button>
+        </div>
+  </aside>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="main">
+
+     <header class="main-header">
+      <h1 class="page-title">طلبات المواعيد </h1>
+      <button class="status-btn">
+        <span class="status-dot"></span>
+        متصل
+      </button>
+    </header>
+
+    
+    <section class="requests-wrapper dash-card">
+
+      <section class="cases-summary">
+    <div class="summary-title">طلبات المواعيد </div>
+    <div class="summary-count">4 طلب في الانتظار</div>
+  
+        <button id="urgentToggle" class="urgent-pill active">
+          <span class="urgent-count">1</span>
+          <span> طلبات قيد الانتظار</span>
+        </button>
+      </section>
+
+      <div class="requests-list">
+
+       
+        <article class="request-card urgent" data-urgent="true" data-status="pending">
+          <header class="request-header">
+            <div class="request-badges">
+              <span class="badge badge-new">جديد</span>
+              <span class="badge badge-urgent">عاجل</span>
+            </div>
+
+            <div class="request-main">
+              <div class="request-person">
+                <div class="avatar-circle">م</div>
+                <div>
+                  <div class="request-name">محمد سالم</div>
+                  <div class="request-type">طلب جلسة فردية</div>
+                </div>
+              </div>
+
+              <div class="request-tags">
+                <span class="pill-pill">أونلاين</span>
+                <span class="pill-pill soft">استشارة نفسية</span>
+              </div>
+            </div>
+
+            <div class="request-status">
+              <span class="status-label">الحالة</span>
+              <span class="status-chip status-pending">قيد المراجعة</span>
+            </div>
+          </header>
+
+          <div class="request-info-row">
+            <div class="info-block">
+              <div class="info-label">تاريخ الجلسة</div>
+              <div class="info-value">2025-03-02</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">وقت الجلسة</div>
+              <div class="info-value">10:00 مساءً</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">مدة الجلسة</div>
+              <div class="info-value">50 دقيقة</div>
+            </div>
+          </div>
+
+          <div class="request-message">
+            <div class="info-label">رسالة المراجع</div>
+            <div class="info-text">
+              أشعر بضغوط نفسية متزايدة وأرغب في حجز جلسة في أقرب وقت ممكن.
+            </div>
+          </div>
+
+          <footer class="request-footer">
+            <button class="btn-outline btn-reject">رفض الطلب</button>
+            <button class="btn-primary btn-accept">قبول الطلب</button>
+          </footer>
+        </article>
+
+        <!-- طلب 2 - غير عاجل -->
+        <article class="request-card" data-urgent="false" data-status="pending">
+          <header class="request-header">
+            <div class="request-badges">
+              <span class="badge badge-new">جديد</span>
+            </div>
+
+            <div class="request-main">
+              <div class="request-person">
+                <div class="avatar-circle">ر</div>
+                <div>
+                  <div class="request-name">ريم عطالله</div>
+                  <div class="request-type">طلب جلسة أونلاين</div>
+                </div>
+              </div>
+
+              <div class="request-tags">
+                <span class="pill-pill">أونلاين</span>
+                <span class="pill-pill soft">جلسة فردية</span>
+              </div>
+            </div>
+
+            <div class="request-status">
+              <span class="status-label">الحالة</span>
+              <span class="status-chip status-pending">قيد المراجعة</span>
+            </div>
+          </header>
+
+          <div class="request-info-row">
+            <div class="info-block">
+              <div class="info-label">تاريخ الجلسة</div>
+              <div class="info-value">2025-02-27</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">وقت الجلسة</div>
+              <div class="info-value">02:00 مساءً</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">مدة الجلسة</div>
+              <div class="info-value">50 دقيقة</div>
+            </div>
+          </div>
+
+          <div class="request-message">
+            <div class="info-label">رسالة المراجع</div>
+            <div class="info-text">
+              أود مناقشة بعض المشكلات العائلية والتحديات في تربية الأبناء.
+            </div>
+          </div>
+
+          <footer class="request-footer">
+            <button class="btn-outline btn-reject">رفض الطلب</button>
+            <button class="btn-primary btn-accept">قبول الطلب</button>
+          </footer>
+        </article>
+
+        <!-- طلب 3 -->
+        <article class="request-card" data-urgent="false" data-status="pending">
+          <header class="request-header">
+            <div class="request-badges">
+              <span class="badge badge-new">جديد</span>
+            </div>
+
+            <div class="request-main">
+              <div class="request-person">
+                <div class="avatar-circle">ع</div>
+                <div>
+                  <div class="request-name">عبادة يوسف</div>
+                  <div class="request-type">طلب جلسة متابعة</div>
+                </div>
+              </div>
+
+              <div class="request-tags">
+                <span class="pill-pill">حضوري</span>
+                <span class="pill-pill soft">جلسة متابعة</span>
+              </div>
+            </div>
+
+            <div class="request-status">
+              <span class="status-label">الحالة</span>
+              <span class="status-chip status-pending">قيد المراجعة</span>
+            </div>
+          </header>
+
+          <div class="request-info-row">
+            <div class="info-block">
+              <div class="info-label">تاريخ الجلسة</div>
+              <div class="info-value">2025-03-05</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">وقت الجلسة</div>
+              <div class="info-value">09:00 مساءً</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">مدة الجلسة</div>
+              <div class="info-value">50 دقيقة</div>
+            </div>
+          </div>
+
+          <div class="request-message">
+            <div class="info-label">رسالة المراجع</div>
+            <div class="info-text">
+              استكمال الخطة العلاجية المتفق عليها في الجلسات السابقة.
+            </div>
+          </div>
+
+          <footer class="request-footer">
+            <button class="btn-outline btn-reject">رفض الطلب</button>
+            <button class="btn-primary btn-accept">قبول الطلب</button>
+          </footer>
+        </article>
+
+        <!-- طلب 4 -->
+        <article class="request-card" data-urgent="false" data-status="pending">
+          <header class="request-header">
+            <div class="request-badges">
+              <span class="badge badge-new">جديد</span>
+            </div>
+
+            <div class="request-main">
+              <div class="request-person">
+                <div class="avatar-circle">ل</div>
+                <div>
+                  <div class="request-name">لينا محمد</div>
+                  <div class="request-type">استشارة أولى</div>
+                </div>
+              </div>
+
+              <div class="request-tags">
+                <span class="pill-pill">أونلاين</span>
+                <span class="pill-pill soft">استشارة أولى</span>
+              </div>
+            </div>
+
+            <div class="request-status">
+              <span class="status-label">الحالة</span>
+              <span class="status-chip status-pending">قيد المراجعة</span>
+            </div>
+          </header>
+
+          <div class="request-info-row">
+            <div class="info-block">
+              <div class="info-label">تاريخ الجلسة</div>
+              <div class="info-value">2025-03-10</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">وقت الجلسة</div>
+              <div class="info-value">11:00 صباحاً</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">مدة الجلسة</div>
+              <div class="info-value">50 دقيقة</div>
+            </div>
+          </div>
+
+          <div class="request-message">
+            <div class="info-label">رسالة المراجع</div>
+            <div class="info-text">
+              أرغب في تقييم حالتي النفسية وبناء خطة علاجية مناسبة.
+            </div>
+          </div>
+
+          <footer class="request-footer">
+            <button class="btn-outline btn-reject">رفض الطلب</button>
+            <button class="btn-primary btn-accept">قبول الطلب</button>
+          </footer>
+        </article>
+
+      </div>
+
+    </section>
+   
+<footer class="main-footer">
+    © 2026 ذات للاستشارات النفسية جميع الحقوق محفوظة.
+</footer>
+
+  </main>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

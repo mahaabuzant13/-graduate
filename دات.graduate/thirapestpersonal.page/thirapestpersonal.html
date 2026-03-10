@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>الملف الشخصي - د. سارة أحمد محمود</title>
+  <link rel="icon" type="./img/Silver.png" href="img/Silver.png">
+    
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- خط -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- أيقونات -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+   <link rel="stylesheet" href="../total.css" />
+</head>
+<body>
+<div class="app">
+
+  <!-- الشريط الجانبي -->
+  <aside class="sidebar">
+   <div class="sidebar-header">
+      <a href="../homepage/index.html">
+                        <img src="img/Frame 392 (1).png" alt="شعار ذات" class="brand-icon">
+                    </a>
+    </div>
+
+    <div class="user-card">
+      <div class="user-info">
+        <div class="user-greeting">مرحباً،</div>
+        <div class="user-name">د. سارة أحمد</div>
+        <div class="user-role">أخصائي نفسي</div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <ul>
+        <li>
+          <a href="../thirapistcontrolpage/thirapistcontrol.html" class="nav-link">
+            <i class="fa-solid fa-gauge"></i>
+            <span>لوحة التحكم</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestcasespage/thirapestcasa.html" class="nav-link">
+            <i class="fa-solid fa-users"></i>
+            <span>الحالات</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestrequestpage/thirapestrequest.html" class="nav-link">
+            <i class="fa-regular fa-bell"></i>
+            <span>طلبات المواعيد</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestappointmentpage/thirapestappointment.html" class="nav-link">
+            <i class="fa-regular fa-calendar-days"></i>
+            <span>مواعيدي</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestnotspage/thirapestnots.html" class="nav-link">
+            <i class="fa-regular fa-note-sticky"></i>
+            <span>ملاحظات الجلسات</span>
+          </a>
+        </li>
+        <li>
+          <a href="./thirapestpersonal.html" class="nav-link active">
+            <i class="fa-solid fa-user"></i>
+            <span>الملف الشخصي</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+            <button class="logout-btn">
+                <img src="./img/Link.png">
+            </button>
+        </div>
+  </aside>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="main">
+
+    <!-- شريط الحالة -->
+    <section class="status-bar">
+      <button class="status-pill online">
+        <span class="dot"></span>
+        <span>متصل</span>
+      </button>
+    </section>
+
+    <!-- عنوان الصفحة -->
+    <header class="page-header">
+      <h1 class="page-title">الملف الشخصي</h1>
+      <button class="edit-profile-btn">
+        <i class="fa-regular fa-pen-to-square"></i>
+        <span>تعديل الملف</span>
+      </button>
+    </header>
+
+    <!-- الهيدر الكبير للملف -->
+    <section class="profile-hero dash-card">
+      <div class="profile-hero-main">
+        <div class="profile-hero-info">
+          <div class="profile-name-row">
+            <h2 class="doctor-name">د. سارة أحمد محمود</h2>
+            <div class="doctor-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-value">4.8</span>
+              <span class="rating-count">(142 تقييم)</span>
+            </div>
+          </div>
+          <div class="doctor-title">
+            أخصائية نفسية - علاج معرفي سلوكي - استشارات أسرية وزوجية
+          </div>
+
+          <div class="doctor-meta-row">
+            <div class="meta-item">
+              <i class="fa-regular fa-id-card"></i>
+              <span>ترخيص وزارة الصحة رقم 12345</span>
+            </div>
+            <div class="meta-item">
+              <i class="fa-regular fa-clock"></i>
+              <span>متاحة لحجز جلسات جديدة</span>
+            </div>
+            <div class="meta-item">
+              <i class="fa-solid fa-globe"></i>
+              <span>حضوري وأونلاين</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-hero-avatar">
+          <div class="avatar-circle-lg">س</div>
+          <div class="avatar-subtext">خبرة 8 سنوات</div>
+        </div>
+      </div>
+
+      <div class="profile-hero-bio">
+        <h3 class="bio-title">نبذة عني</h3>
+        <p class="bio-text">
+          أخصائية نفسية حاصلة على درجة الماجستير في الإرشاد والعلاج النفسي، متخصصة في علاج
+          القلق، الاكتئاب، واضطرابات العلاقات الأسرية. أعمل على تقديم دعم علاجي مبني على
+          أحدث الأساليب العلمية، مع التركيز على تمكين العميل من إدارة حياته بشكل أفضل.
+        </p>
+      </div>
+    </section>
+
+    <!-- كروت الإحصائيات -->
+    <section class="profile-stats-row">
+      <div class="profile-stat-card stat-orange">
+        <div class="stat-icon"><i class="fa-solid fa-user-group"></i></div>
+        <div class="stat-text">
+          <div class="stat-label">إجمالي الحالات</div>
+          <div class="stat-value">142</div>
+        </div>
+      </div>
+
+      <div class="profile-stat-card stat-purple">
+        <div class="stat-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <div class="stat-text">
+          <div class="stat-label">نسبة التحسن</div>
+          <div class="stat-value">92%</div>
+        </div>
+      </div>
+
+      <div class="profile-stat-card stat-green">
+        <div class="stat-icon"><i class="fa-regular fa-calendar-check"></i></div>
+        <div class="stat-text">
+          <div class="stat-label">جلسات منجزة</div>
+          <div class="stat-value">418</div>
+        </div>
+      </div>
+
+      <div class="profile-stat-card stat-blue">
+        <div class="stat-icon"><i class="fa-solid fa-face-smile"></i></div>
+        <div class="stat-text">
+          <div class="stat-label">تقييم المرضى</div>
+          <div class="stat-value">4.8</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- صف معلومات الاتصال + خطة العلاج -->
+    <section class="profile-middle-row">
+      <!-- معلومات الاتصال -->
+      <section class="dash-card contact-card">
+        <header class="card-header">
+          <h3>معلومات الاتصال</h3>
+          <button class="link-btn">تعديل</button>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="label">رقم الجوال</div>
+            <div class="value">+966 55 123 4567</div>
+          </div>
+          <div class="contact-item">
+            <div class="label">البريد الإلكتروني</div>
+            <div class="value">doctor@example.com</div>
+          </div>
+          <div class="contact-item">
+            <div class="label">المدينة</div>
+            <div class="value">الرياض، المملكة العربية السعودية</div>
+          </div>
+          <div class="contact-item">
+            <div class="label">لغة الاستشارة</div>
+            <div class="value">العربية، الإنجليزية</div>
+          </div>
+          <div class="contact-item">
+            <div class="label">سعر الجلسة</div>
+            <div class="value">250 ر.س / 50 دقيقة</div>
+          </div>
+          <div class="contact-item">
+            <div class="label">طرق الدفع</div>
+            <div class="value">مدى، فيزا، ماستر كارد، تحويل بنكي</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- تقرير خطة العلاج (مقفول) -->
+      <section class="dash-card plan-card">
+        <header class="card-header">
+          <h3>تقرير خطة العلاج</h3>
+          <button class="link-btn">إرسال للمريض</button>
+        </header>
+
+        <div class="plan-locked">
+          <div class="lock-icon">
+            <i class="fa-solid fa-lock"></i>
+          </div>
+          <p class="plan-text">
+            تقرير خطة العلاج متاح فقط بعد إكمال التقييم الأولي للحالة.
+          </p>
+          <button class="btn-primary plan-lock-btn">
+            <i class="fa-solid fa-file-medical"></i>
+            <span>بدء إعداد خطة العلاج</span>
+          </button>
+        </div>
+      </section>
+    </section>
+
+    <!-- جدول المواعيد الأسبوعي -->
+    <section class="dash-card schedule-card">
+      <header class="card-header schedule-header">
+        <div>
+          <h3>جدول المواعيد</h3>
+          <p class="schedule-sub">
+            المواعيد المتاحة خلال الأسبوع الحالي (يمكنك تعديل الجدول من إعدادات الحساب)
+          </p>
+        </div>
+        <button id="editScheduleBtn" class="btn-secondary">
+          <i class="fa-regular fa-pen-to-square"></i>
+          تعديل الجدول
+        </button>
+      </header>
+
+      <div class="schedule-days">
+
+        <!-- الأحد -->
+        <div class="schedule-day">
+          <div class="day-name">الأحد</div>
+          <div class="day-slots">
+            <span class="slot-pill">09:00 - 09:50</span>
+            <span class="slot-pill">10:00 - 10:50</span>
+            <span class="slot-pill">11:00 - 11:50</span>
+          </div>
+        </div>
+
+        <!-- الإثنين -->
+        <div class="schedule-day">
+          <div class="day-name">الإثنين</div>
+          <div class="day-slots">
+            <span class="slot-pill">04:00 - 04:50</span>
+            <span class="slot-pill">05:00 - 05:50</span>
+          </div>
+        </div>
+
+        <!-- الثلاثاء -->
+        <div class="schedule-day">
+          <div class="day-name">الثلاثاء</div>
+          <div class="day-slots">
+            <span class="slot-pill">06:00 - 06:50</span>
+            <span class="slot-pill">07:00 - 07:50</span>
+          </div>
+        </div>
+
+        <!-- الأربعاء -->
+        <div class="schedule-day">
+          <div class="day-name">الأربعاء</div>
+          <div class="day-slots">
+            <span class="slot-pill">02:00 - 02:50</span>
+            <span class="slot-pill">03:00 - 03:50</span>
+            <span class="slot-pill">04:00 - 04:50</span>
+          </div>
+        </div>
+
+        <!-- الخميس -->
+        <div class="schedule-day">
+          <div class="day-name">الخميس</div>
+          <div class="day-slots">
+            <span class="slot-pill">09:00 - 09:50</span>
+            <span class="slot-pill">10:00 - 10:50</span>
+          </div>
+        </div>
+
+        <!-- الجمعة -->
+        <div class="schedule-day">
+          <div class="day-name">الجمعة</div>
+          <div class="day-slots">
+            <span class="slot-pill disabled">لا توجد مواعيد متاحة</span>
+          </div>
+        </div>
+
+        <!-- السبت -->
+        <div class="schedule-day">
+          <div class="day-name">السبت</div>
+          <div class="day-slots">
+            <span class="slot-pill disabled">لا توجد مواعيد متاحة</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- التقييمات -->
+    <section class="dash-card reviews-card">
+      <header class="card-header reviews-header">
+        <h3>التقييمات</h3>
+        <div class="reviews-summary">
+          <span class="total-rating">4.8</span>
+          <span class="stars big">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </span>
+          <span class="reviews-count">(142 تقييم)</span>
+        </div>
+      </header>
+
+      <div class="reviews-body">
+        <div class="rating-bars">
+          <div class="rating-row">
+            <span class="rating-label">5 نجوم</span>
+            <div class="rating-bar">
+              <div class="rating-fill" style="width: 70%"></div>
+            </div>
+            <span class="rating-percent">70%</span>
+          </div>
+          <div class="rating-row">
+            <span class="rating-label">4 نجوم</span>
+            <div class="rating-bar">
+              <div class="rating-fill" style="width: 20%"></div>
+            </div>
+            <span class="rating-percent">20%</span>
+          </div>
+          <div class="rating-row">
+            <span class="rating-label">3 نجوم</span>
+            <div class="rating-bar">
+              <div class="rating-fill" style="width: 7%"></div>
+            </div>
+            <span class="rating-percent">7%</span>
+          </div>
+          <div class="rating-row">
+            <span class="rating-label">2 نجوم</span>
+            <div class="rating-bar">
+              <div class="rating-fill" style="width: 2%"></div>
+            </div>
+            <span class="rating-percent">2%</span>
+          </div>
+          <div class="rating-row">
+            <span class="rating-label">1 نجمة</span>
+            <div class="rating-bar">
+              <div class="rating-fill" style="width: 1%"></div>
+            </div>
+            <span class="rating-percent">1%</span>
+          </div>
+        </div>
+
+        <div class="latest-review">
+          <div class="latest-header">
+            <div>
+              <div class="latest-title">أحدث تعليق</div>
+              <div class="latest-sub">من مراجع مجهول - منذ أسبوع</div>
+            </div>
+            <span class="stars small">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </span>
+          </div>
+          <p class="latest-text">
+            دكتورة ممتازة في التشخيص والشرح، ساعدتني كثيراً في فهم مشكلتي ووضع خطة علاج
+            مناسبة.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- فوتر عام -->
+    <footer class="footer">
+      2026 © ذات للاستشارات النفسية. جميع الحقوق محفوظة.
+    </footer>
+
+  </main>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

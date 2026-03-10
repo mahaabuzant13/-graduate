@@ -1,0 +1,127 @@
+
+.header-right {
+    display: flex;
+    align-items: center;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    left: 1195px;
+top: 16px;
+height: Hug(35px);
+width: Hug (193.51px);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    flex: 1;
+    width:490.86px ;
+    height:40px ;
+    top: -2px;
+    left:395px ;
+}
+
+.link{
+   display: block;        
+    width: 100%;          
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0;
+    text-align: center;    
+    text-decoration: none;
+    color: #30B7C4;
+}
+ .nav-link {
+    text-decoration: none;
+    color: #4B5563;
+    font-size: 15px;
+    font-weight: 500;
+    padding-bottom: 3px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+ .nav-link:hover {
+    color: var(--primary);
+}
+
+.nav-link.active {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+} 
+   .active-login {
+    color: var(--primary);
+}
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+/* btnلجيع ال */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease,
+                color 0.2s ease, box-shadow 0.2s ease;
+     flex: 1;  
+    padding: 8px 0;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    width: 127.28px;
+    height: 40px;
+    top:-2px;
+}
+.btn-primary {
+    background-color:  #36A397;
+    color: #ffffff;
+    box-shadow: 0 6px 14px rgba(70, 194, 182, 0.35);
+}
+
+.btn-primary:hover {
+    background-color:  #36A397;
+}
+.page{
+     min-height: calc(100vh - 72px - 40px);
+}
+.hero {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 15px;
+    color: var(--text-muted);
+}
+.main-footer {
+    background-color: #ffffff;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+    font-size: 12px;
+    color: #9ca3af;
+    padding: 10px 0;
+}
+.form-footer {
+    display: flex;
+    justify-content: center; 
+    margin-top: 8px;
+    margin-bottom: 16px;
+    text-align: center;
+}

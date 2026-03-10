@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>ملاحظات الجلسات</title>
+   <link rel="icon" type="./img/Silver.png" href="img/Silver.png">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- خط -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- أيقونات -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="../total.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- الشريط الجانبي -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+       <div class="app-title">
+                <div class="title-text">
+                    <a href="../homepage/index.html">
+                        <img src="img/Frame 392 (1).png" alt="شعار ذات" class="brand-icon">
+                    </a>
+                </div>
+            </div>
+    </div>
+
+    <div class="user-card">
+      <div class="user-info">
+        <div class="user-greeting">مرحباً،</div>
+        <div class="user-name">د. سارة أحمد</div>
+        <div class="user-role">أخصائي نفسي</div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <ul>
+        <li>
+          <a href="../thirapistcontrolpage/thirapistcontrol.html "class="nav-link">
+            <i class="fa-solid fa-gauge"></i>
+            <span>لوحة التحكم</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestcasespage/thirapestcasa.html" class="nav-link">
+            <i class="fa-solid fa-users"></i>
+            <span>الحالات</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestrequestpage/thirapestrequest.html" class="nav-link">
+            <i class="fa-regular fa-bell"></i>
+            <span>طلبات المواعيد</span>
+          </a>
+        </li>
+        <li>
+          <a href="../thirapestappointmentpage/thirapestappointment.html" class="nav-link">
+            <i class="fa-regular fa-calendar-days"></i>
+            <span>مواعيدي</span>
+          </a>
+        </li>
+        <li>
+          <a href="./thirapestnots.html" class="nav-link active">
+            <i class="fa-regular fa-note-sticky"></i>
+            <span>ملاحظات الجلسات</span>
+          </a>
+        </li>
+         <li>
+          <a href="../thirapestpersonal.page/thirapestpersonal.html" class="nav-link">
+            <i class="fa-solid fa-user"></i>
+            <span>الملف الشخصي</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+     <div class="sidebar-footer">
+            <button class="logout-btn">
+                <img src="./img/Link.png">
+            </button>
+        </div>
+  </aside>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="main">
+
+    <!-- الشريط العلوي الصغير (متصل + اختيار الجلسة) -->
+    <section class="top-bar">
+      <div class="top-right">
+        <h1 class="page-title">ملاحظات الجلسات</h1>
+      </div>
+      <div class="top-left">
+        <button class="status-pill online">
+          <span class="dot"></span>
+          <span>متصل</span>
+        </button>
+
+        <div class="session-select-wrapper">
+          <button id="sessionToggle" class="session-btn">
+            جلسة رقم 5
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div id="sessionMenu" class="session-menu">
+            <button data-session="5">جلسة رقم 5 (الحالية)</button>
+            <button data-session="4">جلسة رقم 4</button>
+            <button data-session="3">جلسة رقم 3</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- الكرت الرئيسي لملاحظات الجلسة -->
+    <section class="notes-wrapper dash-card">
+
+      <header class="notes-header">
+        <div>
+          <h2 class="notes-title">ملاحظات الجلسة</h2>
+          <p class="notes-subtitle">
+            نوث لتوثيق تفاصيل الجلسة الحالية ومتابعة حالة العميل.
+          </p>
+        </div>
+      </header>
+
+      <form id="sessionNotesForm" class="notes-form">
+
+        <!-- معلومات أساسية -->
+        <section class="notes-section" data-section>
+          <header class="section-header">
+            <div class="section-title-wrap">
+              <i class="fa-regular fa-clipboard section-icon"></i>
+              <h3 class="section-title">معلومات أساسية</h3>
+            </div>
+            <button type="button" class="section-toggle">
+              <i class="fa-solid fa-chevron-up"></i>
+            </button>
+          </header>
+
+          <p class="section-hint">اكتب معلومات الجلسة الحالية.</p>
+
+          <div class="section-body">
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="caseName">اسم الحالة<span class="required">*</span></label>
+                <input type="text" id="caseName" placeholder="اكتب اسم الحالة">
+              </div>
+
+              <div class="form-group">
+                <label for="sessionType">نوع الجلسة<span class="required">*</span></label>
+                <select id="sessionType">
+                  <option value="">اختر نوع الجلسة</option>
+                  <option>جلسة فردية</option>
+                  <option>جلسة أسرية</option>
+                  <option>جلسة زوجية</option>
+                  <option>متابعة</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-3">
+              <div class="form-group">
+                <label for="sessionNumber">رقم الجلسة</label>
+                <input type="number" id="sessionNumber" placeholder="5">
+              </div>
+              <div class="form-group">
+                <label for="sessionDate">تاريخ الجلسة (الميلادي)<span class="required">*</span></label>
+                <input type="date" id="sessionDate" value="2025-02-23">
+              </div>
+              <div class="form-group">
+                <label for="sessionDuration">مدة الجلسة (بالدقائق)</label>
+                <input type="number" id="sessionDuration" placeholder="50">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- محتوى الجلسة -->
+        <section class="notes-section" data-section>
+          <header class="section-header">
+            <div class="section-title-wrap">
+              <i class="fa-regular fa-file-lines section-icon"></i>
+              <h3 class="section-title">محتوى الجلسة</h3>
+            </div>
+            <button type="button" class="section-toggle">
+              <i class="fa-solid fa-chevron-up"></i>
+            </button>
+          </header>
+
+          <p class="section-hint">قم بكتابة ملخص الجلسة والنقاط الرئيسية.</p>
+
+          <div class="section-body">
+            <div class="form-group">
+              <label for="sessionSummary">ملخص الجلسة<span class="required">*</span></label>
+              <textarea id="sessionSummary" rows="3"
+                        placeholder="اكتب ملخصاً عاماً لما تمت مناقشته خلال الجلسة..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="mainEvents">الأحداث / المواضيع الرئيسية</label>
+              <textarea id="mainEvents" rows="2"
+                        placeholder="ما هي أهم المواضيع التي تم التركيز عليها؟"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="clientReactions">تفاعل العميل واستجابته</label>
+              <textarea id="clientReactions" rows="2"
+                        placeholder="وصف مشاعر العميل، تفاعله، واستجابته للتدخلات."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="usedTechniques">التقنيات والإستراتيجيات المستخدمة</label>
+              <textarea id="usedTechniques" rows="2"
+                        placeholder="مثل: إعادة البناء المعرفي، الاسترخاء، الواجبات المنزلية..."></textarea>
+            </div>
+          </div>
+        </section>
+
+        <!-- التقييم والتقدم -->
+        <section class="notes-section" data-section>
+          <header class="section-header">
+            <div class="section-title-wrap">
+              <i class="fa-regular fa-circle-check section-icon"></i>
+              <h3 class="section-title">التقييم والتقدم</h3>
+            </div>
+            <button type="button" class="section-toggle">
+              <i class="fa-solid fa-chevron-up"></i>
+            </button>
+          </header>
+
+          <p class="section-hint">قيّم مدى تحسن العميل مقارنة بالجلسات السابقة.</p>
+
+          <div class="section-body">
+            <div class="form-group">
+              <label for="progressLevel">تقييم التقدم العام</label>
+              <select id="progressLevel">
+                <option value="">اختر التقييم</option>
+                <option>لا يوجد تحسن</option>
+                <option>تحسن طفيف</option>
+                <option>تحسن متوسط</option>
+                <option>تحسن ملحوظ</option>
+                <option>تحسن كبير</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="progressNotes">ملاحظات حول التقدم</label>
+              <textarea id="progressNotes" rows="2"
+                        placeholder="اشرح أي جوانب تحسن أو تراجع في حالة العميل."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="nextGoals">الأهداف للجلسات القادمة</label>
+              <textarea id="nextGoals" rows="2"
+                        placeholder="ما هي الأهداف أو المواضيع التي سيتم التركيز عليها مستقبلاً؟"></textarea>
+            </div>
+          </div>
+        </section>
+
+        <!-- الملاحظات الأخرى -->
+        <section class="notes-section" data-section>
+          <header class="section-header">
+            <div class="section-title-wrap">
+              <i class="fa-regular fa-circle-question section-icon"></i>
+              <h3 class="section-title">ملاحظات أخرى</h3>
+            </div>
+            <button type="button" class="section-toggle">
+              <i class="fa-solid fa-chevron-up"></i>
+            </button>
+          </header>
+
+          <p class="section-hint">اكتب أي ملاحظات إضافية أو تنبيهات تحتاج لمراجعتها لاحقاً.</p>
+
+          <div class="section-body">
+            <div class="form-group">
+              <label for="extraNotes">ملاحظات إضافية</label>
+              <textarea id="extraNotes" rows="3"
+                        placeholder="أي تفاصيل أخرى تود تسجيلها عن هذه الجلسة."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="followupActions">إجراءات المتابعة</label>
+              <textarea id="followupActions" rows="2"
+                        placeholder="مثل: التواصل مع ولي الأمر، إرسال مواد توعوية، تحديد موعد متابعة..."></textarea>
+            </div>
+          </div>
+        </section>
+
+        <!-- أزرار الحفظ -->
+        <div class="form-actions">
+          <button type="submit" class="btn-primary wide">حفظ الملاحظات</button>
+          <button type="button" id="cancelNotes" class="cancel-link">إلغاء الحفظ</button>
+        </div>
+
+        <!-- تنبيه أسفل النموذج -->
+        <p class="notes-footer-text">
+          ملاحظة: هذه الملاحظات مخصصة للاستخدام العلاجي فقط، وتُحفظ بشكل آمن وفقاً لسياسة الخصوصية.
+        </p>
+      </form>
+
+    </section>
+
+    <footer class="footer">
+      2026 © ذات للاستشارات النفسية. جميع الحقوق محفوظة.
+    </footer>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
